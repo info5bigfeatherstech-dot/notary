@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" fill="none">
+  <rect width="640" height="640" rx="32" fill="#112A46"/>
+  <circle cx="320" cy="320" r="220" stroke="#C8A75D" stroke-width="3"/>
+  <circle cx="320" cy="320" r="190" stroke="#C8A75D" stroke-opacity=".48" stroke-width="1.5"/>
+  <path d="M320 168l37 75 83 12-60 58 14 82-74-39-74 39 14-82-60-58 83-12 37-75z" fill="#C8A75D" fill-opacity=".92"/>
+  <path d="M320 268v92m-46-46h92" stroke="#112A46" stroke-width="12" stroke-linecap="round"/>
+  <text x="320" y="458" text-anchor="middle" fill="#FAF7F0" font-family="Georgia,serif" font-size="25" letter-spacing="5">NOTARY PUBLIC</text>
+  <text x="320" y="493" text-anchor="middle" fill="#C8A75D" font-family="Arial,sans-serif" font-size="13" letter-spacing="4">TRUST · CARE · INTEGRITY</text>
+</svg>
