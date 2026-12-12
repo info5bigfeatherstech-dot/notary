@@ -18,7 +18,8 @@ export const useUIStore = create<UIStore>((set) => ({
   activeFaqId: null,
   language: "en",
   setMobileMenuOpen: (mobileMenuOpen) => set({ mobileMenuOpen }),
-  toggleMobileMenu: () => set((state) => ({ mobileMenuOpen: !state.mobileMenuOpen })),
+  toggleMobileMenu: () =>
+    set((state) => ({ mobileMenuOpen: !state.mobileMenuOpen })),
   setActiveFaqId: (activeFaqId) => set({ activeFaqId }),
   setLanguage: (language) => set({ language }),
 }));

@@ -1,13 +1,16 @@
 export type Language = "en" | "hi";
 
 export const contact = {
-  name: "Deshmukh & Associates",
-  city: "",
+  name: "Deshmukh Stamp and Setu Kendra",
+  tagline:
+    "Your One-Stop Destination for Legal Documentation, Government Services and Online Solutions.",
+  subtitle: "Legal Documentation, Government Services & Online Solutions",
+  city: "Chandrapur, Maharashtra",
   phone: "",
   phoneDisplay: "",
   email: "",
   emailDisplay: "",
-  address: "",
+  address: "Near Collector Office, RTO Office Road, Chandrapur, Maharashtra",
   registration: "",
   hours: "Mon–Sat, 9:30 AM–6:00 PM",
   whatsapp: "",
@@ -18,140 +21,318 @@ export const siteContent = {
   en: {
     utility: { hours: "Mon–Sat, 9:30 AM–6:00 PM", language: "Language" },
     nav: [
-      ["Services", "#services"], ["Process", "#process"], ["About", "#about"],
-      ["Pricing", "#pricing"], ["FAQ", "#faq"], ["Contact", "#contact"],
+      ["Services", "/services"],
+      ["Process", "/process"],
+      ["About", "/about"],
+      ["Pricing", "/pricing"],
+      ["FAQ", "/faq"],
+      ["Contact", "/contact"],
     ],
-    book: "Book Appointment",
-    heroEyebrow: "NOTARY PUBLIC · ADVOCATE",
-    heroTitle: "Clear, careful notary services for your important documents",
-    heroSub: "Clear guidance through notarisation, with a careful and convenient process from first enquiry to signed document.",
+    book: "Enquire / Book",
+    heroEyebrow: "DESHMUKH STAMP AND SETU KENDRA · CHANDRAPUR",
+    heroTitle:
+      "Your One-Stop Destination for Legal Documentation & Government Services",
+    heroSub:
+      "Stamp papers, notary services, affidavits, registered rent agreements, government certificates, business registrations, land records and online solutions — all under one roof near Collector Office, Chandrapur.",
     callNow: "Call Now",
-    trustChips: ["Document review before service", "Appointment availability confirmed", "Fees explained in advance"],
+    trustChips: [
+      "Marathi & English drafting",
+      "Document check before submission",
+      "Transparent fee guidance",
+    ],
     trustEyebrow: "TRUSTED WITH CARE",
-    trustTitle: "A careful process, backed by experience",
-    servicesEyebrow: "HOW WE CAN HELP",
-    servicesTitle: "Notary services for important moments",
-    servicesIntro: "Practical, attentive help with common document notarisation and verification needs.",
+    trustTitle: "Reliable assistance under one roof",
+    servicesEyebrow: "BIFURCATION OF SERVICES",
+    servicesTitle: "Comprehensive services for citizens, students & businesses",
+    servicesIntro:
+      "Select any category or click a specific service below to pre-fill your enquiry or appointment request.",
     processEyebrow: "SIMPLE AND CLEAR",
     processTitle: "How it works",
-    bringTitle: "Documents to bring",
-    bring: ["Government photo ID", "Address proof", "Original documents for review", "Passport photos, if required"],
-    aboutEyebrow: "MEET YOUR NOTARY",
-    aboutTitle: "Professional service, with a personal approach",
-    aboutBody: "Every document and circumstance is different. Deshmukh & Associates provides a respectful, detail-oriented notary service and explains the steps involved before you proceed. Appointments are subject to document review and applicable law.",
-    aboutQuote: "“Careful verification today helps you move forward with confidence.”",
-    practiceAreas: ["Affidavits and declarations", "Property and authority documents", "Business agreements", "Certified copies and attestations"],
+    bringTitle: "Common documents to keep handy",
+    bring: [
+      "Aadhaar Card / Government photo ID",
+      "Address proof",
+      "Relevant original certificates & forms",
+      "Passport-size photographs, if required",
+    ],
+    aboutEyebrow: "ABOUT OUR KENDRA",
+    aboutTitle: "Reliable, customer-friendly assistance under one roof",
+    aboutBody:
+      "Deshmukh Stamp and Setu Kendra, located near Collector Office, RTO Office Road, Chandrapur, Maharashtra, provides convenient and careful assistance for legal documentation, government certificates, business registrations, education & recruitment forms, land records and digital services.",
+    aboutQuote:
+      "“Clear guidance, proper documentation and reliable assistance under one roof.”",
+    practiceAreas: [
+      "Legal & Documentation Services",
+      "Government Certificates & Citizen Services",
+      "Business Registration & Taxation",
+      "RTO, Education & Land Records",
+    ],
     pricingEyebrow: "CLEAR FEES",
-    pricingTitle: "Fees and charges",
-    pricingIntro: "We explain applicable government fees and any agreed drafting or facilitation charges before work begins.",
-    feeTable: ["Service", "Prescribed notarial fee", "Optional service / drafting"],
-    feesNote: "Fees as per applicable Notary Rules; final charges confirmed before service.",
+    pricingTitle: "Fees & charges",
+    pricingIntro:
+      "Government fees, statutory charges and our service charges vary by service and complexity, and are explained clearly before work begins.",
+    feeTable: [
+      "Service Category",
+      "Government / Statutory Fee",
+      "Service / Drafting Charge",
+    ],
+    feesNote:
+      "Applicable government fees and service charges are confirmed before proceeding.",
     faqEyebrow: "GOOD TO KNOW",
     faqTitle: "Frequently asked questions",
-    contactEyebrow: "LET’S GET STARTED",
-    contactTitle: "Book an appointment",
-    contactIntro: "Share a few details and we’ll confirm availability and the documents you’ll need.",
+    faqIntro:
+      "Answers to common questions about our services, documents, timelines and procedures at Deshmukh Stamp and Setu Kendra.",
+    contactEyebrow: "CONTACT US",
+    contactTitle: "Enquire or book a visit",
+    contactIntro:
+      "Share your requirement and we’ll guide you on the required documents, applicable charges and next steps.",
     form: {
-      name: "Full name", phone: "Phone number", email: "Email address", service: "Service required",
-      chooseService: "Choose a service", date: "Preferred date", time: "Preferred time",
-      chooseTime: "Select a time slot", message: "Message (optional)", consent: "I agree to be contacted about this appointment.",
-      submit: "Request appointment", submitting: "Sending request…", successTitle: "Request received",
-      successBody: "Thank you. We’ll contact you to confirm your appointment details.",
-      error: "We couldn’t send your request. Please try again or call us directly.",
+      name: "Full name",
+      phone: "Phone number",
+      email: "Email address",
+      service: "Service required",
+      chooseService: "Choose a service",
+      date: "Preferred date",
+      time: "Preferred time",
+      chooseTime: "Select a time slot",
+      message: "Message / Document details (optional)",
+      consent: "I agree to be contacted regarding this enquiry.",
+      submit: "Submit enquiry",
+      submitting: "Sending request…",
+      successTitle: "Enquiry received",
+      successBody:
+        "Thank you. We will contact you with document requirements and next steps.",
+      error:
+        "We couldn’t send your request. Please try again or visit our office.",
       times: ["9:30 AM–12:00 PM", "12:00 PM–3:00 PM", "3:00 PM–6:00 PM"],
     },
     contactDetails: "Contact details",
     addressLabel: "Office address",
     hoursLabel: "Working hours",
     whatsapp: "Message on WhatsApp",
+    contactNote:
+      "For enquiries, service details and assistance, contact us through our phone or WhatsApp facility, or visit our office during working hours.",
     disclosuresTitle: "Important notices",
     disclosures: [
-      "A notary’s role is limited to the functions permitted by applicable law and does not include legal advice outside that role.",
-      "A document cannot be notarised unless the signer appears before the notary and is properly identified.",
-      "Notarisation does not guarantee acceptance of a document or any particular outcome by a third party.",
-      "Service availability depends on document type and applicable law. Please contact us before relying on a service.",
+      "We provide documentation and online application assistance. Final approval of government certificates and applications depends entirely on the eligibility, verification and decision of the concerned government authority.",
+      "Certain services require your physical presence for verification, biometric authentication or signing before the notary.",
+      "Stamp papers of different denominations are subject to stock availability and applicable government regulations.",
+      "Processing times depend on the nature of the service and the concerned government department.",
     ],
-    footerText: "Attentive, professional notary services for individuals, families and businesses.",
+    footerText:
+      "Your One-Stop Destination for Legal Documentation, Government Services and Online Solutions.",
     quickLinks: "Quick links",
     privacy: "Privacy details available on request",
     terms: "Terms available on request",
     mobileCall: "Call",
-    mobileBook: "Book",
+    mobileBook: "Enquire",
   },
   hi: {
     utility: { hours: "सोम–शनि, सुबह 9:30–शाम 6:00", language: "भाषा" },
     nav: [
-      ["सेवाएँ", "#services"], ["प्रक्रिया", "#process"], ["परिचय", "#about"],
-      ["शुल्क", "#pricing"], ["प्रश्न", "#faq"], ["संपर्क", "#contact"],
+      ["सेवाएँ", "/services"],
+      ["प्रक्रिया", "/process"],
+      ["परिचय", "/about"],
+      ["शुल्क", "/pricing"],
+      ["प्रश्न", "/faq"],
+      ["संपर्क", "/contact"],
     ],
-    book: "अपॉइंटमेंट बुक करें",
-    heroEyebrow: "नोटरी पब्लिक · अधिवक्ता",
-    heroTitle: "आपके महत्वपूर्ण दस्तावेज़ों के लिए स्पष्ट और सावधानीपूर्ण नोटरी सेवाएँ",
-    heroSub: "पहली पूछताछ से हस्ताक्षरित दस्तावेज़ तक, सावधानीपूर्वक और सुविधाजनक नोटरी प्रक्रिया।",
+    book: "पूछताछ / अपॉइंटमेंट",
+    heroEyebrow: "देशमुख स्टैम्प एंड सेतु केंद्र · चंद्रपुर",
+    heroTitle:
+      "कानूनी दस्तावेज़, सरकारी सेवाओं और ऑनलाइन समाधानों के लिए एक ही स्थान",
+    heroSub:
+      "स्टैम्प पेपर, नोटरी सेवाएँ, शपथपत्र, पंजीकृत किराया अनुबंध, सरकारी प्रमाणपत्र, व्यवसाय पंजीकरण, भूमि अभिलेख और ऑनलाइन सेवाएँ — कलेक्टर ऑफिस रोड, चंद्रपुर के पास।",
     callNow: "अभी कॉल करें",
-    trustChips: ["सेवा से पहले दस्तावेज़ की जाँच", "अपॉइंटमेंट की उपलब्धता की पुष्टि", "शुल्क की जानकारी पहले"],
-    trustEyebrow: "विश्वास और सावधानी",
-    trustTitle: "अनुभव के साथ एक सावधानीपूर्ण प्रक्रिया",
-    servicesEyebrow: "हम कैसे मदद कर सकते हैं",
-    servicesTitle: "महत्वपूर्ण कार्यों के लिए नोटरी सेवाएँ",
-    servicesIntro: "दस्तावेज़ नोटरीकरण और सत्यापन की सामान्य आवश्यकताओं में व्यावहारिक सहायता।",
+    trustChips: [
+      "मराठी और अंग्रेजी ड्राफ्टिंग",
+      "आवेदन से पहले दस्तावेज़ जाँच",
+      "स्पष्ट शुल्क जानकारी",
+    ],
+    trustEyebrow: "विश्वास और सुविधा",
+    trustTitle: "एक ही छत के नीचे विश्वसनीय सहायता",
+    servicesEyebrow: "सेवाओं का वर्गीकरण",
+    servicesTitle: "नागरिकों, छात्रों और व्यवसायों के लिए संपूर्ण सेवाएँ",
+    servicesIntro:
+      "नीचे दी गई किसी भी श्रेणी या विशिष्ट सेवा को चुनकर अपनी पूछताछ भेजें।",
     processEyebrow: "सरल और स्पष्ट",
     processTitle: "प्रक्रिया",
-    bringTitle: "साथ लाने वाले दस्तावेज़",
-    bring: ["सरकारी फोटो पहचान पत्र", "पते का प्रमाण", "जाँच के लिए मूल दस्तावेज़", "आवश्यक होने पर पासपोर्ट फोटो"],
-    aboutEyebrow: "अपने नोटरी से मिलें",
-    aboutTitle: "पेशेवर सेवा, व्यक्तिगत दृष्टिकोण",
-    aboutBody: "हर दस्तावेज़ और परिस्थिति अलग होती है। Deshmukh & Associates सम्मानपूर्वक और सावधानी से नोटरी सेवा देते हैं और आगे बढ़ने से पहले प्रक्रिया समझाते हैं। अपॉइंटमेंट दस्तावेज़ की जाँच और लागू कानून के अधीन हैं।",
-    aboutQuote: "“आज का सावधानीपूर्ण सत्यापन आपको आत्मविश्वास से आगे बढ़ने में मदद करता है।”",
-    practiceAreas: ["शपथपत्र और घोषणाएँ", "संपत्ति और प्राधिकरण दस्तावेज़", "व्यावसायिक अनुबंध", "प्रमाणित प्रतियाँ और सत्यापन"],
+    bringTitle: "साथ रखने योग्य सामान्य दस्तावेज़",
+    bring: [
+      "आधार कार्ड / सरकारी फोटो पहचान पत्र",
+      "पते का प्रमाण",
+      "संबंधित मूल प्रमाणपत्र और फॉर्म",
+      "आवश्यक होने पर पासपोर्ट फोटो",
+    ],
+    aboutEyebrow: "हमारे केंद्र के बारे में",
+    aboutTitle: "एक ही छत के नीचे विश्वसनीय और ग्राहक-अनुकूल सहायता",
+    aboutBody:
+      "देशमुख स्टैम्प एंड सेतु केंद्र (कलेक्टर ऑफिस के पास, आरटीओ ऑफिस रोड, चंद्रपुर, महाराष्ट्र) कानूनी दस्तावेज़, सरकारी प्रमाणपत्र, व्यवसाय पंजीकरण, छात्रवृत्ति एवं भर्ती फॉर्म, भूमि अभिलेख और डिजिटल सेवाओं के लिए सुविधाजनक सहायता प्रदान करता है।",
+    aboutQuote:
+      "“सही मार्गदर्शन, उचित दस्तावेज़ और एक ही स्थान पर विश्वसनीय सहायता।”",
+    practiceAreas: [
+      "कानूनी और दस्तावेज़ सेवाएँ",
+      "सरकारी प्रमाणपत्र और नागरिक सेवाएँ",
+      "व्यवसाय पंजीकरण और कराधान",
+      "आरटीओ, शिक्षा और भूमि अभिलेख",
+    ],
     pricingEyebrow: "स्पष्ट शुल्क",
     pricingTitle: "शुल्क और लागत",
-    pricingIntro: "कार्य शुरू होने से पहले लागू सरकारी शुल्क और सहमत मसौदा या सुविधा शुल्क बताए जाते हैं।",
-    feeTable: ["सेवा", "निर्धारित नोटरी शुल्क", "वैकल्पिक सेवा / मसौदा"],
-    feesNote: "लागू नोटरी नियमों के अनुसार शुल्क; अंतिम लागत सेवा से पहले बताई जाएगी।",
+    pricingIntro:
+      "सरकारी शुल्क और सेवा शुल्क सेवा के प्रकार व जटिलता के अनुसार अलग-अलग होते हैं, जिन्हें कार्य शुरू करने से पहले स्पष्ट किया जाता है।",
+    feeTable: [
+      "सेवा श्रेणी",
+      "सरकारी / वैधानिक शुल्क",
+      "सेवा / ड्राफ्टिंग शुल्क",
+    ],
+    feesNote:
+      "लागू सरकारी शुल्क और सेवा शुल्क कार्य शुरू करने से पहले बताए जाते हैं।",
     faqEyebrow: "जानने योग्य बातें",
     faqTitle: "अक्सर पूछे जाने वाले प्रश्न",
-    contactEyebrow: "शुरू करें",
-    contactTitle: "अपॉइंटमेंट बुक करें",
-    contactIntro: "कुछ जानकारी साझा करें; हम उपलब्धता और आवश्यक दस्तावेज़ों की पुष्टि करेंगे।",
+    faqIntro:
+      "देशमुख स्टैम्प एंड सेतु केंद्र की सेवाओं, दस्तावेज़ों, समय और प्रक्रिया से जुड़े सामान्य प्रश्नों के उत्तर।",
+    contactEyebrow: "संपर्क करें",
+    contactTitle: "पूछताछ करें या विज़िट बुक करें",
+    contactIntro:
+      "अपनी आवश्यकता साझा करें; हम आवश्यक दस्तावेज़ों, शुल्क और अगली प्रक्रिया के बारे में मार्गदर्शन करेंगे।",
     form: {
-      name: "पूरा नाम", phone: "फोन नंबर", email: "ईमेल पता", service: "आवश्यक सेवा",
-      chooseService: "सेवा चुनें", date: "पसंदीदा तारीख", time: "पसंदीदा समय",
-      chooseTime: "समय चुनें", message: "संदेश (वैकल्पिक)", consent: "मैं इस अपॉइंटमेंट के बारे में संपर्क किए जाने के लिए सहमत हूँ।",
-      submit: "अपॉइंटमेंट अनुरोध करें", submitting: "अनुरोध भेजा जा रहा है…", successTitle: "अनुरोध प्राप्त हुआ",
-      successBody: "धन्यवाद। अपॉइंटमेंट की पुष्टि के लिए हम आपसे संपर्क करेंगे।",
-      error: "अनुरोध नहीं भेजा जा सका। कृपया फिर प्रयास करें या सीधे कॉल करें।",
-      times: ["सुबह 9:30–दोपहर 12:00", "दोपहर 12:00–3:00", "दोपहर 3:00–शाम 6:00"],
+      name: "पूरा नाम",
+      phone: "फोन नंबर",
+      email: "ईमेल पता",
+      service: "आवश्यक सेवा",
+      chooseService: "सेवा चुनें",
+      date: "पसंदीदा तारीख",
+      time: "पसंदीदा समय",
+      chooseTime: "समय चुनें",
+      message: "संदेश / दस्तावेज़ विवरण (वैकल्पिक)",
+      consent: "मैं इस पूछताछ के संबंध में संपर्क किए जाने के लिए सहमत हूँ।",
+      submit: "अनुरोध भेजें",
+      submitting: "अनुरोध भेजा जा रहा है…",
+      successTitle: "अनुरोध प्राप्त हुआ",
+      successBody:
+        "धन्यवाद। दस्तावेज़ों की जानकारी और अगली प्रक्रिया के लिए हम आपसे संपर्क करेंगे।",
+      error: "अनुरोध नहीं भेजा जा सका। कृपया फिर प्रयास करें या कार्यालय आएँ।",
+      times: [
+        "सुबह 9:30–दोपहर 12:00",
+        "दोपहर 12:00–3:00",
+        "दोपहर 3:00–शाम 6:00",
+      ],
     },
     contactDetails: "संपर्क विवरण",
     addressLabel: "कार्यालय का पता",
     hoursLabel: "कार्य समय",
     whatsapp: "WhatsApp पर संदेश भेजें",
+    contactNote:
+      "पूछताछ, सेवा विवरण और सहायता के लिए फोन या WhatsApp के माध्यम से संपर्क करें, या कार्य समय में कार्यालय पधारें।",
     disclosuresTitle: "महत्वपूर्ण सूचनाएँ",
     disclosures: [
-      "नोटरी की भूमिका लागू कानून द्वारा अनुमत कार्यों तक सीमित है और इसमें उस भूमिका से बाहर की कानूनी सलाह शामिल नहीं है।",
-      "हस्ताक्षरकर्ता की नोटरी के समक्ष उपस्थिति और उचित पहचान के बिना दस्तावेज़ नोटरीकृत नहीं किया जा सकता।",
-      "नोटरीकरण किसी तीसरे पक्ष द्वारा दस्तावेज़ की स्वीकृति या किसी परिणाम की गारंटी नहीं देता।",
-      "सेवा की उपलब्धता दस्तावेज़ के प्रकार और लागू कानून पर निर्भर करती है। सेवा पर निर्भर होने से पहले संपर्क करें।",
+      "हम दस्तावेज़ और ऑनलाइन आवेदन सहायता प्रदान करते हैं। सरकारी प्रमाणपत्रों की अंतिम स्वीकृति संबंधित सरकारी प्राधिकरण के सत्यापन और निर्णय पर निर्भर करती है।",
+      "कुछ सेवाओं के लिए सत्यापन, बायोमेट्रिक प्रमाणीकरण या नोटरी के समक्ष हस्ताक्षर हेतु व्यक्तिगत उपस्थिति आवश्यक होती है।",
+      "विभिन्न मूल्यवर्ग के स्टैम्प पेपर स्टॉक की उपलब्धता और सरकारी नियमों के अधीन हैं।",
+      "प्रक्रिया का समय सेवा के प्रकार और संबंधित सरकारी विभाग पर निर्भर करता है।",
     ],
-    footerText: "व्यक्तियों, परिवारों और व्यवसायों के लिए सावधानीपूर्ण, पेशेवर नोटरी सेवाएँ।",
+    footerText:
+      "कानूनी दस्तावेज़, सरकारी सेवाओं और ऑनलाइन समाधानों के लिए आपका विश्वसनीय केंद्र।",
     quickLinks: "त्वरित लिंक",
     privacy: "गोपनीयता विवरण अनुरोध पर उपलब्ध",
     terms: "नियम और शर्तें अनुरोध पर उपलब्ध",
     mobileCall: "कॉल",
-    mobileBook: "बुक करें",
+    mobileBook: "पूछताछ",
   },
 } as const;
 
 export const services = [
-  { id: "affidavits", icon: "FileText", image: "photo-1450101499163-c8848c66ca85", name: "Affidavits and Declarations", description: "Notarisation of declarations and affidavits, subject to review." },
-  { id: "power-of-attorney", icon: "Landmark", image: "photo-1505664194779-8beaceb93744", name: "Power of Attorney", description: "Verification and notarisation for authority documents." },
-  { id: "agreements", icon: "FileCheck2", image: "photo-1521791136064-7986c2920216", name: "Agreements and Contracts", description: "Notarisation support for personal and business agreements." },
-  { id: "true-copy", icon: "CopyCheck", image: "photo-1554224155-6726b3ff858f", name: "True Copy / Document Certification", description: "Certified copies after comparison with original documents." },
-  { id: "name-change", icon: "UserRoundPen", image: "photo-1455390582262-044c545e78ef", name: "Name Change and Gazette Support", description: "Notarial steps and document support for name changes." },
-  { id: "translation", icon: "Languages", image: "photo-1456513080510-7bf3a84b82f8", name: "Translation Verification", description: "Verification support for translated documents where permitted." },
-  { id: "apostille", icon: "Globe2", image: "photo-1436491865332-7a61a109cc05", name: "Apostille and Embassy Attestation", description: "Guidance on document attestation requirements and process." },
-  { id: "oath", icon: "ScrollText", image: "photo-1589829545856-d10d557cf95f", name: "Oath and Statutory Declarations", description: "Administration of oaths and statutory declarations." },
+  {
+    id: "legal-documentation",
+    icon: "Scale",
+    image: "photo-1450101499163-c8848c66ca85",
+    name: "Legal & Documentation Services",
+    description:
+      "Stamp papers, notarisation, affidavits, rent agreements, bilingual drafting and marriage or gazette documentation.",
+    items: [
+      "Stamp Paper",
+      "Notary Services",
+      "Affidavit Preparation",
+      "Registered Rent Agreement",
+      "Marathi & English Drafting",
+      "Gazette Name Change",
+      "Marriage Certificate",
+    ],
+  },
+  {
+    id: "government-certificates",
+    icon: "Landmark",
+    image: "photo-1505664194779-8beaceb93744",
+    name: "Government Certificates & Citizen Services",
+    description:
+      "Online application and documentation assistance for state and central citizen certificates.",
+    items: [
+      "Caste Certificate",
+      "Caste Validity Certificate",
+      "Income Certificate",
+      "Non-Creamy Layer Certificate",
+      "Domicile and Nationality Certificate",
+      "EWS Certificate",
+      "Central Caste Certificate",
+      "Solvency Certificate",
+      "Life Certificate",
+      "Ayushman Card",
+    ],
+  },
+  {
+    id: "business-taxation",
+    icon: "Briefcase",
+    image: "photo-1554224155-6726b3ff858f",
+    name: "Business Registration & Taxation Services",
+    description:
+      "Registrations, licences, PAN card and Digital Signature Certificates for individuals and businesses.",
+    items: [
+      "Shop Act Registration",
+      "Udyam Registration (MSME)",
+      "GST Registration",
+      "Food License (FSSAI)",
+      "PAN Card",
+      "Digital Signature Certificate (DSC)",
+    ],
+  },
+  {
+    id: "rto-insurance-passport",
+    icon: "Car",
+    image: "photo-1436491865332-7a61a109cc05",
+    name: "RTO, Insurance & Passport Services",
+    description:
+      "Assistance for vehicle insurance policies, Passport Seva forms and police verification procedures.",
+    items: ["Vehicle Insurance", "Passport Seva", "Police Verification"],
+  },
+  {
+    id: "education-recruitment",
+    icon: "GraduationCap",
+    image: "photo-1456513080510-7bf3a84b82f8",
+    name: "Education, Scholarship & Recruitment Services",
+    description:
+      "Careful online form filling, document uploading and submission support for students and job applicants.",
+    items: [
+      "All Scholarship Forms",
+      "Government Recruitment Forms",
+      "Online Application Forms",
+    ],
+  },
+  {
+    id: "land-property-digital",
+    icon: "MapPinned",
+    image: "photo-1589829545856-d10d557cf95f",
+    name: "Land Records, Property & Digital Services",
+    description:
+      "Digitally available land extracts, mutation applications and colour or black-and-white printing.",
+    items: [
+      "7/12 (Saatbara)",
+      "Property Card",
+      "Mutation / E-Ferfar",
+      "E-Mojni",
+      "Color Printing",
+      "Black & White Printing",
+    ],
+  },
 ] as const;
 
 export const images = {
@@ -164,39 +345,289 @@ export const images = {
 } as const;
 
 export const serviceHighlights = [
-  { title: "Document review", description: "We review your document and explain the notarial steps involved." },
-  { title: "Identity checks", description: "Bring valid identification for the required in-person verification." },
-  { title: "Clear fees", description: "Applicable fees and any agreed service charges are confirmed in advance." },
-  { title: "Appointment support", description: "Share your requirements so we can confirm availability and next steps." },
+  {
+    title: "6 Service Verticals",
+    description:
+      "Legal, Setu certificates, business, RTO/passport, education and land records.",
+  },
+  {
+    title: "Bilingual Drafting",
+    description:
+      "Affidavits, agreements and legal drafting in both Marathi and English.",
+  },
+  {
+    title: "WhatsApp Support",
+    description:
+      "Share documents for preliminary checking wherever digital submission is permitted.",
+  },
+  {
+    title: "Prime Location",
+    description:
+      "Conveniently situated near Collector Office, RTO Office Road, Chandrapur.",
+  },
 ] as const;
 
 export const steps = [
-  { title: "Choose a service", body: "Tell us what document or notarial act you need." },
-  { title: "Book a slot / send details", body: "Request a suitable time and share basic document details." },
-  { title: "Verify ID and sign before notary", body: "Bring originals and sign only in the notary’s presence." },
-  { title: "Collect your notarised document", body: "We’ll explain the next steps and collection arrangements." },
+  {
+    title: "Choose your service",
+    body: "Select from legal documentation, Setu certificates, business, RTO, education or land records.",
+  },
+  {
+    title: "Share or bring documents",
+    body: "Contact us via phone, WhatsApp or visit our office to confirm the exact document checklist.",
+  },
+  {
+    title: "Drafting & online submission",
+    body: "We prepare drafts, verify details and assist with online filing, biometrics or notarisation.",
+  },
+  {
+    title: "Track & collect",
+    body: "Receive your documents or track application status using your application reference.",
+  },
 ] as const;
 
 export const pricing = [
-  { service: "Affidavit / declaration", fee: "As prescribed", optional: "Confirmed before work begins" },
-  { service: "Power of Attorney", fee: "As prescribed", optional: "Confirmed before work begins" },
-  { service: "True copy certification", fee: "As prescribed", optional: "Confirmed before work begins" },
-  { service: "Agreement / other act", fee: "As prescribed", optional: "Confirmed before work begins" },
+  {
+    service:
+      "Legal & Documentation (Stamp, Notary, Affidavits, Rent Agreement)",
+    fee: "As per government norms",
+    optional: "Confirmed before work begins",
+  },
+  {
+    service: "Government Certificates & Setu Services",
+    fee: "Applicable government fee",
+    optional: "Confirmed before work begins",
+  },
+  {
+    service: "Business Registration, GST, FSSAI, PAN & DSC",
+    fee: "Applicable statutory fee",
+    optional: "Confirmed before work begins",
+  },
+  {
+    service: "Land Records, Recruitment, Passport & Printing",
+    fee: "As applicable",
+    optional: "Confirmed before work begins",
+  },
 ] as const;
 
 export const serviceCommitments = [
-  { title: "Respectful guidance", description: "Understand the process before deciding how to proceed." },
-  { title: "Careful verification", description: "Identity and documents are checked as required for the notarial act." },
-  { title: "Upfront fee confirmation", description: "Any applicable fees are explained before work begins." },
+  {
+    title: "All Services Under One Roof",
+    description:
+      "Handle documentation, government certificates, business registrations and online forms in a single visit.",
+  },
+  {
+    title: "Preliminary Document Check",
+    description:
+      "We help review document requirements in advance to reduce avoidable errors or rejections.",
+  },
+  {
+    title: "Clear Procedural Guidance",
+    description:
+      "Understand timelines, required personal appearances and applicable charges upfront.",
+  },
 ] as const;
 
-export const faqs = [
-  { question: "Is a notarised document legally valid?", answer: "Notarisation verifies or records a notarial act within the notary’s legal authority. It does not by itself make every document valid, replace required registration or stamping, or guarantee acceptance by another authority. Requirements depend on the document and its intended use." },
-  { question: "What ID do I need to bring?", answer: "Bring current government-issued photo identification. Address proof and any additional identity documents may be required depending on the document and applicable rules; please confirm when booking." },
-  { question: "How long does notarisation take?", answer: "Timing depends on the document, identity checks and whether it is complete. Many straightforward appointments are completed during the visit, but additional review may be needed." },
-  { question: "Can you come to my home or office?", answer: "Doorstep appointments may be available by prior arrangement and depend on location, availability and the document involved. Additional travel charges may apply." },
-  { question: "What is the difference between a notary and an attorney?", answer: "A notary performs the notarial acts authorised by law, such as administering oaths or witnessing signatures. An attorney advises and represents clients on legal matters. Notarisation is not a substitute for independent legal advice." },
-  { question: "Do you notarise documents I signed earlier?", answer: "A signer must appear before the notary, be identified and acknowledge or sign as required. We cannot notarise a signature without the required personal appearance." },
-  { question: "What is the difference between apostille and attestation?", answer: "An apostille is a certificate used under the Hague Apostille Convention to authenticate a public document for use in another member country. Attestation is a broader term for authentication/legalisation steps. The correct route depends on the destination and document." },
-  { question: "What payment methods do you accept?", answer: "Payment options can vary. Please confirm current accepted methods and any applicable charges when booking." },
-] as const;
+export type FaqCategory =
+  | "General"
+  | "Legal & Docs"
+  | "Certificates & Business"
+  | "Travel, Education & Land";
+
+export const faqCategories: ("All" | FaqCategory)[] = [
+  "All",
+  "General",
+  "Legal & Docs",
+  "Certificates & Business",
+  "Travel, Education & Land",
+];
+
+export const faqs: readonly {
+  question: string;
+  answer: string;
+  category: FaqCategory;
+}[] = [
+  {
+    category: "General",
+    question: "What services does Deshmukh Stamp and Setu Kendra provide?",
+    answer:
+      "We provide a wide range of services, including stamp papers, notary services, affidavit drafting, registered rent agreements, government certificates, business registrations, PAN cards, passport assistance, vehicle insurance, scholarship forms, recruitment applications, land records and various online services.",
+  },
+  {
+    category: "General",
+    question: "Where is Deshmukh Stamp and Setu Kendra located?",
+    answer:
+      "Our office is located near Collector Office, RTO Office Road, Chandrapur, Maharashtra.",
+  },
+  {
+    category: "General",
+    question: "How can I enquire about any service?",
+    answer:
+      "You can contact us through our phone number, WhatsApp or by visiting our office during working hours.",
+  },
+  {
+    category: "General",
+    question:
+      "Do I need to visit your office personally to avail of the services?",
+    answer:
+      "Not necessarily. Many services can be initiated online by sharing the required documents. However, certain services may require your physical presence for verification, biometric authentication or other formalities.",
+  },
+  {
+    category: "Legal & Docs",
+    question: "Do you provide services in both Marathi and English?",
+    answer:
+      "Yes. We provide documentation, affidavit drafting, agreements and other drafting services in both Marathi and English.",
+  },
+  {
+    category: "General",
+    question: "What documents are required to avail of your services?",
+    answer:
+      "The required documents depend on the type of service. You can contact us before visiting our office to know the specific document requirements.",
+  },
+  {
+    category: "General",
+    question: "How much time does it take to complete a service?",
+    answer:
+      "The processing time depends on the nature of the service and the concerned government department. Some services can be completed quickly, while others may take several working days or longer.",
+  },
+  {
+    category: "General",
+    question: "What are your service charges?",
+    answer:
+      "Our service charges vary depending on the type and complexity of the service. Government fees, statutory charges and our service charges may be separate. You can contact us for the applicable charges before proceeding.",
+  },
+  {
+    category: "General",
+    question: "Can I send my documents through WhatsApp?",
+    answer:
+      "Yes. You can share documents through WhatsApp for preliminary checking and processing wherever digital submission is permitted.",
+  },
+  {
+    category: "General",
+    question: "Can you help if my online application gets rejected?",
+    answer:
+      "Yes. We can assist you in understanding the rejection reason and guide you regarding corrections or further procedures, subject to applicable rules.",
+  },
+  {
+    category: "General",
+    question:
+      "Do you guarantee approval of government certificates and applications?",
+    answer:
+      "No. We provide documentation and application assistance. Final approval depends entirely on the eligibility, verification and decision of the concerned government authority.",
+  },
+  {
+    category: "General",
+    question: "Do you provide urgent services?",
+    answer:
+      "We try to process customer requests as efficiently as possible. However, completion time depends on the nature of the service and the concerned authority's procedures.",
+  },
+  {
+    category: "General",
+    question: "Can I apply for multiple services at your centre?",
+    answer:
+      "Yes. You can avail of multiple documentation, government certificate, business registration and online application services at our centre.",
+  },
+  {
+    category: "Travel, Education & Land",
+    question: "Do you assist with government scholarship applications?",
+    answer:
+      "Yes. We assist students with various scholarship applications, online form filling, document uploading and application submission procedures.",
+  },
+  {
+    category: "Travel, Education & Land",
+    question: "Can you help with government job recruitment forms?",
+    answer:
+      "Yes. We assist candidates with online government recruitment applications, form filling, document uploading and related procedures.",
+  },
+  {
+    category: "Legal & Docs",
+    question: "Do you provide stamp papers of different denominations?",
+    answer:
+      "Yes. We provide stamp papers in available denominations, subject to stock availability and applicable government regulations.",
+  },
+  {
+    category: "Legal & Docs",
+    question: "Can you prepare affidavits for different purposes?",
+    answer:
+      "Yes. We prepare affidavits for various purposes, including name correction, address correction, educational matters, income-related matters and other legal or administrative requirements.",
+  },
+  {
+    category: "Legal & Docs",
+    question: "Do you provide registered rent agreement services?",
+    answer:
+      "Yes. We assist with drafting, documentation and registration procedures for rent agreements as per applicable rules.",
+  },
+  {
+    category: "Certificates & Business",
+    question: "Can you help with PAN Card applications and corrections?",
+    answer:
+      "Yes. We assist with new PAN card applications, corrections and related documentation.",
+  },
+  {
+    category: "Certificates & Business",
+    question:
+      "Do you assist with Income, Caste and Non-Creamy Layer Certificates?",
+    answer:
+      "Yes. We assist eligible applicants with online applications and documentation for Income, Caste, Non-Creamy Layer, EWS and other government certificates.",
+  },
+  {
+    category: "Certificates & Business",
+    question: "Do you provide assistance with Caste Validity Certificates?",
+    answer:
+      "Yes. We assist applicants with documentation, online application procedures and submission-related formalities for Caste Validity Certificates.",
+  },
+  {
+    category: "Certificates & Business",
+    question: "Can you help with GST, Udyam and Shop Act Registration?",
+    answer:
+      "Yes. We provide assistance with GST Registration, Udyam Registration and Shop Act Registration for eligible businesses.",
+  },
+  {
+    category: "Travel, Education & Land",
+    question: "Do you provide vehicle insurance services?",
+    answer:
+      "Yes. We assist customers with vehicle insurance-related services and policy processing, subject to insurer requirements.",
+  },
+  {
+    category: "Travel, Education & Land",
+    question: "Can you help with Passport applications?",
+    answer:
+      "Yes. We assist applicants with passport application forms, documentation and appointment-related procedures.",
+  },
+  {
+    category: "Travel, Education & Land",
+    question: "Can I get my 7/12 extract and Property Card at your centre?",
+    answer:
+      "Yes. We assist customers in obtaining digitally available land records, including 7/12 extracts and Property Cards.",
+  },
+  {
+    category: "Travel, Education & Land",
+    question: "Do you assist with Mutation and E-Ferfar applications?",
+    answer:
+      "Yes. We provide assistance with online mutation applications and E-Ferfar-related procedures.",
+  },
+  {
+    category: "Travel, Education & Land",
+    question: "Do you provide Colour and Black & White Printing?",
+    answer:
+      "Yes. We provide colour printing, black-and-white printing and other document-related services.",
+  },
+  {
+    category: "Certificates & Business",
+    question: "Can you assist with Digital Signature Certificates (DSC)?",
+    answer:
+      "Yes. We assist customers with Digital Signature Certificate applications and related procedures, subject to verification requirements.",
+  },
+  {
+    category: "General",
+    question: "How can I check the status of my application?",
+    answer:
+      "Where an online tracking facility is available, we can assist you in checking your application status using the relevant application details.",
+  },
+  {
+    category: "General",
+    question: "Why should I choose Deshmukh Stamp and Setu Kendra?",
+    answer:
+      "We aim to provide reliable, convenient and customer-friendly assistance for legal documentation, government services, business registrations and online applications under one roof.",
+  },
+];

@@ -14,7 +14,10 @@ type BookingStore = {
   status: BookingStatus;
   errorMessage: string;
   setService: (service: string) => void;
-  updateField: <K extends BookingField>(field: K, value: BookingFormData[K]) => void;
+  updateField: <K extends BookingField>(
+    field: K,
+    value: BookingFormData[K],
+  ) => void;
   setFormData: (data: BookingFormData) => void;
   submit: () => Promise<boolean>;
   reset: () => void;
@@ -42,7 +45,12 @@ export const useBookingStore = create<BookingStore>()(
           errorMessage: "",
         })),
       setFormData: (formData) =>
-        set({ formData, selectedService: formData.service, status: "idle", errorMessage: "" }),
+        set({
+          formData,
+          selectedService: formData.service,
+          status: "idle",
+          errorMessage: "",
+        }),
       submit: async () => {
         const { formData } = get();
         set({ status: "loading", errorMessage: "" });
@@ -54,17 +62,33 @@ export const useBookingStore = create<BookingStore>()(
           });
           if (!response.ok) {
             const result = (await response.json()) as { error?: string };
-            set({ status: "error", errorMessage: result.error ?? "Unable to submit your request." });
+            set({
+              status: "error",
+              errorMessage: result.error ?? "Unable to submit your request.",
+            });
             return false;
           }
-          set({ status: "success", formData: emptyBooking, selectedService: "" });
+          set({
+            status: "success",
+            formData: emptyBooking,
+            selectedService: "",
+          });
           return true;
         } catch {
-          set({ status: "error", errorMessage: "A network error occurred. Please try again." });
+          set({
+            status: "error",
+            errorMessage: "A network error occurred. Please try again.",
+          });
           return false;
         }
       },
-      reset: () => set({ formData: emptyBooking, selectedService: "", status: "idle", errorMessage: "" }),
+      reset: () =>
+        set({
+          formData: emptyBooking,
+          selectedService: "",
+          status: "idle",
+          errorMessage: "",
+        }),
     }),
     {
       name: "notary-booking-draft",
